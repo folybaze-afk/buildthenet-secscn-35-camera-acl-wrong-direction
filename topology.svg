@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16775" height="8042" viewBox="0 0 16775 8042" role="img" aria-label="Topology: New camera VLAN policy blinded the NMS">
+<title>Topology: New camera VLAN policy blinded the NMS</title>
+<style>
+svg{color-scheme:light dark}
+.bg{fill:Canvas}
+.ln{stroke:CanvasText;stroke-opacity:.55;stroke-width:1.5}
+.ln.down{stroke-dasharray:5 4}
+.dev{fill:Canvas;stroke:CanvasText;stroke-width:1.5}
+.t{fill:CanvasText;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.h{font-size:15px;font-weight:700}
+.lbl{font-size:13px;font-weight:600}
+.sub{font-size:10px;opacity:.65;letter-spacing:.06em}
+.port{font-size:9.5px;opacity:.85;paint-order:stroke;stroke:Canvas;stroke-width:3px;stroke-linejoin:round}
+</style>
+<rect class="bg" fill="none" x="0" y="0" width="16775" height="8042"/>
+<text class="t h" x="48" y="40">New camera VLAN policy blinded the NMS</text>
+<line class="ln" stroke="currentColor" x1="948.9" y1="115.0" x2="6489.6" y2="3416.6"/>
+<line class="ln" stroke="currentColor" x1="948.9" y1="115.0" x2="2391.0" y2="115.0"/>
+<line class="ln" stroke="currentColor" x1="6489.6" y1="3416.6" x2="4516.2" y2="3416.6"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="3416.6" x2="6489.6" y2="4479.2"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="3416.6" x2="4516.2" y2="4403.3"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="4403.3" x2="4516.2" y2="5390.0"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="2391.0" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="6641.4" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="3605.4" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="5427.0" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="2391.0" y1="6528.5" x2="1328.4" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="2391.0" y1="6528.5" x2="2846.4" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="6641.4" y1="6528.5" x2="5882.4" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="6641.4" y1="6528.5" x2="7400.4" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="6641.4" y1="6528.5" x2="8614.8" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="4516.2" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="11499.0" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="14686.8" y2="6528.5"/>
+<line class="ln" stroke="currentColor" x1="4516.2" y1="5390.0" x2="1935.6" y2="5390.0"/>
+<line class="ln" stroke="currentColor" x1="1935.6" y1="5390.0" x2="114.0" y2="4479.2"/>
+<line class="ln" stroke="currentColor" x1="1935.6" y1="5390.0" x2="948.9" y2="4479.2"/>
+<line class="ln" stroke="currentColor" x1="1935.6" y1="5390.0" x2="1783.8" y2="4479.2"/>
+<line class="ln" stroke="currentColor" x1="11499.0" y1="6528.5" x2="10132.8" y2="7970.6"/>
+<line class="ln" stroke="currentColor" x1="11499.0" y1="6528.5" x2="10967.7" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="11499.0" y1="6528.5" x2="11802.6" y2="7970.6"/>
+<line class="ln" stroke="currentColor" x1="11499.0" y1="6528.5" x2="12637.5" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="11499.0" y1="6528.5" x2="13472.4" y2="7970.6"/>
+<line class="ln" stroke="currentColor" x1="14686.8" y1="6528.5" x2="13320.6" y2="7970.6"/>
+<line class="ln" stroke="currentColor" x1="14686.8" y1="6528.5" x2="14155.5" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="14686.8" y1="6528.5" x2="14990.4" y2="7970.6"/>
+<line class="ln" stroke="currentColor" x1="14686.8" y1="6528.5" x2="15825.3" y2="7667.0"/>
+<line class="ln" stroke="currentColor" x1="14686.8" y1="6528.5" x2="16660.2" y2="7970.6"/>
+<text class="t port" text-anchor="middle" x="2057.0" y="778.3">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="5381.5" y="2759.3">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="1237.3" y="118.0">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="2102.6" y="118.0">Fa0</text>
+<text class="t port" text-anchor="middle" x="6094.9" y="3419.6">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4910.9" y="3419.6">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="4910.9" y="3632.2">Gi0/2</text>
+<text class="t port" text-anchor="middle" x="6094.9" y="4269.7">Fa0</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="3617.0">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="4209.0">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="4603.7">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="5195.7">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4091.2" y="5620.7">Gi0/2</text>
+<text class="t port" text-anchor="middle" x="2816.0" y="6303.8">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4941.2" y="5620.7">Gi0/3</text>
+<text class="t port" text-anchor="middle" x="6216.4" y="6303.8">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4334.0" y="5620.7">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="3787.6" y="6303.8">Fa0</text>
+<text class="t port" text-anchor="middle" x="4698.4" y="5620.7">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="5244.8" y="6303.8">Fa0</text>
+<text class="t port" text-anchor="middle" x="2178.5" y="6759.2">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="1540.9" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="2482.1" y="6759.2">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="2755.3" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="6489.6" y="6759.2">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="6034.2" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="6793.2" y="6759.2">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="7248.6" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="7036.1" y="6759.2">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="8220.1" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="5620.7">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="4516.2" y="6303.8">Fa0</text>
+<text class="t port" text-anchor="middle" x="5912.8" y="5620.7">Gi0/4</text>
+<text class="t port" text-anchor="middle" x="10102.4" y="6303.8">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="6550.3" y="5620.7">Gi0/5</text>
+<text class="t port" text-anchor="middle" x="12652.7" y="6303.8">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="4000.1" y="5393.0">Gi0/6</text>
+<text class="t port" text-anchor="middle" x="2451.7" y="5393.0">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="1571.3" y="5210.9">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="478.3" y="4664.4">Fa0</text>
+<text class="t port" text-anchor="middle" x="1738.3" y="5210.9">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="1146.2" y="4664.4">Fa0</text>
+<text class="t port" text-anchor="middle" x="1905.2" y="5210.9">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="1814.2" y="4664.4">Fa0</text>
+<text class="t port" text-anchor="middle" x="11225.8" y="6820.0">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="10406.0" y="7685.2">Fa0</text>
+<text class="t port" text-anchor="middle" x="11392.7" y="6759.2">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="11074.0" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="11559.7" y="6820.0">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="11741.9" y="7685.2">Fa0</text>
+<text class="t port" text-anchor="middle" x="11726.7" y="6759.2">Fa0/4</text>
+<text class="t port" text-anchor="middle" x="12409.8" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="11893.7" y="6820.0">Fa0/5</text>
+<text class="t port" text-anchor="middle" x="13077.7" y="7685.2">Gi0</text>
+<text class="t port" text-anchor="middle" x="14413.6" y="6820.0">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="13593.8" y="7685.2">Fa0</text>
+<text class="t port" text-anchor="middle" x="14580.5" y="6759.2">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="14261.8" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="14747.5" y="6820.0">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="14929.7" y="7685.2">Fa0</text>
+<text class="t port" text-anchor="middle" x="14914.5" y="6759.2">Fa0/4</text>
+<text class="t port" text-anchor="middle" x="15597.6" y="7442.3">Fa0</text>
+<text class="t port" text-anchor="middle" x="15081.5" y="6820.0">Fa0/5</text>
+<text class="t port" text-anchor="middle" x="16265.5" y="7685.2">Gi0</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="882.9" y="92.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="948.9" y="113.0">ISP-PE1</text>
+<text class="t sub" text-anchor="middle" x="948.9" y="128.0">ROUTER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="2325.0" y="92.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="2391.0" y="113.0">INET-HOST</text>
+<text class="t sub" text-anchor="middle" x="2391.0" y="128.0">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="6423.6" y="3393.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="6489.6" y="3414.6">TCS-EDGE-RTR01</text>
+<text class="t sub" text-anchor="middle" x="6489.6" y="3429.6">ROUTER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="4450.2" y="3393.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="4516.2" y="3414.6">TCS-EDGE-FW01</text>
+<text class="t sub" text-anchor="middle" x="4516.2" y="3429.6">FIREWALL</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="6423.6" y="4456.2" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="6489.6" y="4477.2">TCS-WEB-DMZ01</text>
+<text class="t sub" text-anchor="middle" x="6489.6" y="4492.2">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="4450.2" y="4380.3" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="4516.2" y="4401.3">TCS-CORE-RTR01</text>
+<text class="t sub" text-anchor="middle" x="4516.2" y="4416.3">ROUTER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="4450.2" y="5367.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="4516.2" y="5388.0">TCS-DIST-SW01</text>
+<text class="t sub" text-anchor="middle" x="4516.2" y="5403.0">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="2325.0" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="2391.0" y="6526.5">TCS-ACC-SW01</text>
+<text class="t sub" text-anchor="middle" x="2391.0" y="6541.5">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="6575.4" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="6641.4" y="6526.5">TCS-ACC-SW02</text>
+<text class="t sub" text-anchor="middle" x="6641.4" y="6541.5">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="3539.4" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="3605.4" y="6526.5">TCS-FILE-SRV01</text>
+<text class="t sub" text-anchor="middle" x="3605.4" y="6541.5">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="5361.0" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="5427.0" y="6526.5">TCS-NMS01</text>
+<text class="t sub" text-anchor="middle" x="5427.0" y="6541.5">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1262.4" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1328.4" y="7665.0">TCS-PC-USR01</text>
+<text class="t sub" text-anchor="middle" x="1328.4" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="2780.4" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="2846.4" y="7665.0">TCS-PC-FIN01</text>
+<text class="t sub" text-anchor="middle" x="2846.4" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="5816.4" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="5882.4" y="7665.0">TCS-PC-USR02</text>
+<text class="t sub" text-anchor="middle" x="5882.4" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="7334.4" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="7400.4" y="7665.0">TCS-PC-FIN02</text>
+<text class="t sub" text-anchor="middle" x="7400.4" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="8548.8" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="8614.8" y="7665.0">TCS-CAM-LOBBY01</text>
+<text class="t sub" text-anchor="middle" x="8614.8" y="7680.0">CAMERA</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="4450.2" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="4516.2" y="6526.5">TCS-NVR01</text>
+<text class="t sub" text-anchor="middle" x="4516.2" y="6541.5">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="11433.0" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="11499.0" y="6526.5">TCS-ACC-SW03</text>
+<text class="t sub" text-anchor="middle" x="11499.0" y="6541.5">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="14620.8" y="6505.5" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="14686.8" y="6526.5">TCS-ACC-SW04</text>
+<text class="t sub" text-anchor="middle" x="14686.8" y="6541.5">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1869.6" y="5367.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1935.6" y="5388.0">TCS-SRV-SW01</text>
+<text class="t sub" text-anchor="middle" x="1935.6" y="5403.0">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="48.0" y="4456.2" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="114.0" y="4477.2">TCS-DC01</text>
+<text class="t sub" text-anchor="middle" x="114.0" y="4492.2">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="882.9" y="4456.2" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="948.9" y="4477.2">TCS-APP-SRV01</text>
+<text class="t sub" text-anchor="middle" x="948.9" y="4492.2">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1717.8" y="4456.2" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1783.8" y="4477.2">TCS-BKP-SRV01</text>
+<text class="t sub" text-anchor="middle" x="1783.8" y="4492.2">SERVER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="10066.8" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="10132.8" y="7968.6">TCS-PC-USR03</text>
+<text class="t sub" text-anchor="middle" x="10132.8" y="7983.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="10901.7" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="10967.7" y="7665.0">TCS-PC-USR04</text>
+<text class="t sub" text-anchor="middle" x="10967.7" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="11736.6" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="11802.6" y="7968.6">TCS-PC-FIN03</text>
+<text class="t sub" text-anchor="middle" x="11802.6" y="7983.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="12571.5" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="12637.5" y="7665.0">TCS-PRN-FL2-01</text>
+<text class="t sub" text-anchor="middle" x="12637.5" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="13406.4" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="13472.4" y="7968.6">TCS-AP-FL2-01</text>
+<text class="t sub" text-anchor="middle" x="13472.4" y="7983.6">AP</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="13254.6" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="13320.6" y="7968.6">TCS-PC-USR05</text>
+<text class="t sub" text-anchor="middle" x="13320.6" y="7983.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="14089.5" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="14155.5" y="7665.0">TCS-PC-USR06</text>
+<text class="t sub" text-anchor="middle" x="14155.5" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="14924.4" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="14990.4" y="7968.6">TCS-PC-FIN04</text>
+<text class="t sub" text-anchor="middle" x="14990.4" y="7983.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="15759.3" y="7644.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="15825.3" y="7665.0">TCS-PRN-FL2-02</text>
+<text class="t sub" text-anchor="middle" x="15825.3" y="7680.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="16594.2" y="7947.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="16660.2" y="7968.6">TCS-AP-FL2-02</text>
+<text class="t sub" text-anchor="middle" x="16660.2" y="7983.6">AP</text>
+</svg>

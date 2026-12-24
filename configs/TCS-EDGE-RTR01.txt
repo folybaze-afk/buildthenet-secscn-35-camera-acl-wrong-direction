@@ -1,0 +1,39 @@
+Current configuration : 1842 bytes
+version 15.0
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service <removed>
+hostname TCS-EDGE-RTR01
+<removed>
+username netadmin privilege 15 <removed>
+ip domain-name tcs.corp.example
+ip nat inside source static 172.16.55.10 203.0.113.5
+ip nat inside source list 1 interface GigabitEthernet0/0 overload
+!
+interface GigabitEthernet0/0
+ no shutdown
+ ip address 203.0.113.2 255.255.255.248
+ ip nat outside
+!
+interface GigabitEthernet0/1
+ no shutdown
+ ip address 10.55.254.1 255.255.255.252
+ ip nat inside
+ip route 0.0.0.0 0.0.0.0 203.0.113.1
+ip route 10.55.0.0 255.255.0.0 10.55.254.2
+ip route 172.16.55.0 255.255.255.0 10.55.254.2
+snmp-server <removed>
+ntp server 10.55.99.50
+logging trap 6
+logging host 10.55.99.50
+access-list 1 permit 10.55.0.0 0.0.255.255
+access-list 15 permit 10.55.99.0 0.0.0.255
+line con 0
+ exec-timeout 10 0
+ login local
+line vty 0 4
+ access-class 15 in
+ exec-timeout 10 0
+ login local
+ transport input ssh
+end
